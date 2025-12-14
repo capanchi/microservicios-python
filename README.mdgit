@@ -1,0 +1,19 @@
+# microservicios-python
+initgit
+add
+README.mdgit
+commit
+-m
+first commit
+git
+branch
+-M
+maingit
+remote
+add
+origin
+https://github.com/capanchi/microservicios-python.gitgit
+push
+-u
+origin
+main
